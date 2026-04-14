@@ -1,0 +1,29 @@
+name: Plugin Request
+description: Request a plugin to be added to the Neo Zed plugin registry
+title: "<plugin_name>"
+labels: ["plugin"]
+body:
+  - type: checkboxes
+    attributes:
+      label: Check for existing issues
+      description: Check the backlog of issues to reduce the chances of creating duplicates; if an issue already exists, place a `+1` (👍) on it.
+      options:
+        - label: Completed
+          required: true
+  - type: input
+    attributes:
+      label: Plugin repository
+      description: Link to the plugin source repository if it already exists.
+      placeholder: https://github.com/example/my-plugin
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: What should the plugin do?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Misc notes
+    validations:
+      required: false

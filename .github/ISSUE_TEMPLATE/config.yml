@@ -1,0 +1,4 @@
+contact_links:
+  - name: Are you experiencing a bug with a specific plugin? Please open an issue in the plugin's source repository.
+    url: https://github.com/neozed-industries/plugins/tree/main/plugins
+    about: Plugin source lives directly in this repository under plugins/<id>.

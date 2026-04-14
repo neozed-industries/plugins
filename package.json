@@ -1,0 +1,31 @@
+{
+  "type": "module",
+  "volta": {
+    "node": "20.20.2"
+  },
+  "scripts": {
+    "fmt": "prettier --write .",
+    "build": "tsc -p .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "package-plugins": "node src/package-plugins.js",
+    "sort-plugins": "node src/sort-plugins.js",
+    "danger": "danger"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1027.0",
+    "@iarna/toml": "2.2.5",
+    "@types/semver": "^7.7.1",
+    "semver": "^7.7.4"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "22.0.5",
+    "@tsconfig/strictest": "2.0.8",
+    "@types/node": "20.19.39",
+    "danger": "13.0.7",
+    "danger-plugin-pr-hygiene": "0.7.1",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.4"
+  }
+}

@@ -1,0 +1,21 @@
+name: Other Request
+description: Request plugin registry infrastructure or policy work
+labels: ["needs infrastructure"]
+body:
+  - type: checkboxes
+    attributes:
+      label: Check for existing issues
+      description: Check the backlog of issues to reduce the chances of creating duplicates; if an issue already exists, place a `+1` (👍) on it.
+      options:
+        - label: Completed
+          required: true
+  - type: textarea
+    attributes:
+      label: Request details
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Misc notes
+    validations:
+      required: false

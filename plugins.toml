@@ -1,0 +1,3 @@
+[codex-usage-plugin]
+directory = "plugins/codex-usage-plugin"
+version = "0.1.0"

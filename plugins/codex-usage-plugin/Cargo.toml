@@ -1,0 +1,32 @@
+[package]
+name = "codex-usage-plugin"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "GPL-3.0-or-later"
+
+[features]
+default = []
+mirror = ["dep:gpui_plugin", "dep:ui_plugin"]
+
+[[bin]]
+name = "codex-usage-plugin"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.86"
+base64 = "0.22"
+gpui_plugin = { git = "https://github.com/neozed-industries/neo-zed.git", package = "gpui_plugin", optional = true }
+keyring = "3.6.3"
+open = "5.0.0"
+rand = "0.9"
+reqwest = { git = "https://github.com/zed-industries/reqwest.git", rev = "c15662463bda39148ba154100dd44d3fba5873a4", package = "zed-reqwest", default-features = false, features = ["blocking", "charset", "http2", "multipart", "rustls-tls-native-roots", "socks", "stream"] }
+serde = { version = "1.0.221", features = ["derive", "rc"] }
+serde_json = { version = "1.0.144", features = ["preserve_order", "raw_value"] }
+sha2 = "0.10"
+smol = "2.0"
+ui_plugin = { git = "https://github.com/neozed-industries/neo-zed.git", package = "ui_plugin", optional = true }
+url = "2.2"
+
+[dev-dependencies]
+tempfile = "3.20.0"
